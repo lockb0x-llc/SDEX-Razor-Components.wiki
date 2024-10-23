@@ -47,7 +47,7 @@ The architecture follows a **client-centric, modular approach**, where each comp
   - Models (for representing order data)
 - **Data Flow:**
   - Fetches existing order details for editing.
-  - Submits the modified order directly to Horizon.
+  - Cancels existing order then submits the modified order directly to Horizon.
 
 ### Order Cancellation Component
 - **Description:** Enables users to cancel open orders directly from the component interface.
